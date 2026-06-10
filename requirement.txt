@@ -1,0 +1,12 @@
+
+flask
+langfuse
+gradio
+python-dotenv
+fastapi 
+uvicorn 
+langdetect
+Guardrails
+vaderSentiment
+Langfuse
+openai
